@@ -1,0 +1,95 @@
+/* ОБЩИЙ СТИЛЬ ДЛЯ СТРАНИЦ (Go.html и сайт "Миоры") */
+
+/* Фон и шрифт всей страницы */
+body {
+    background-color: beige;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+/* Заголовки по центру */
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Заголовок h2 с тенью */
+h2 {
+    color: #8b0000;
+    text-shadow: 1px 1px 2px #cccccc;
+}
+
+/* Ссылки */
+a {
+    color: #1a5fb4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #cc0000;
+    text-decoration: underline;
+}
+
+/* Таблицы: сплошная рамка, по центру, тень */
+table {
+    border-collapse: collapse;
+    margin: 15px auto;
+    background-color: #fffdf5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+th, td {
+    border: 1px solid #bbbbbb;
+    padding: 8px 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #d9c9a3;
+    color: #4b3a1a;
+}
+
+/* Чередование цвета строк */
+tr:nth-child(even) td {
+    background-color: #f7f1e1;
+}
+
+/* Картинки: не вылезают за страницу, скруглённые углы, тень */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Горизонтальные линии */
+hr {
+    border: none;
+    border-top: 1px solid #b0a080;
+    margin: 15px 0;
+}
+
+/* Абзацы */
+p {
+    margin: 10px 0;
+}
+
+/* Меню-ссылки (элементы с align="center") */
+p[align="center"] a {
+    margin: 0 6px;
+}
+
+/* Стиль для подписи <small> */
+small {
+    color: #666666;
+}
+
+/* Плавное изменение ссылок и картинок */
+a, img {
+    transition: all 0.3s ease;
+}
